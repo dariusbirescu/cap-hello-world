@@ -1,0 +1,17 @@
+meta {
+  name: Weather Missing Location
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{baseUrl}}/weather
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "location": ""
+  }
+}

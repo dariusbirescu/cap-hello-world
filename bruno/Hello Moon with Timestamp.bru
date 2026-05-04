@@ -1,0 +1,17 @@
+meta {
+  name: Hello Moon with Timestamp
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/helloMoon
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "timestamp": "2026-05-04T10:00:00Z"
+  }
+}

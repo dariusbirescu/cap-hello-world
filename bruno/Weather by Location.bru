@@ -1,0 +1,21 @@
+meta {
+  name: Weather by Location
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{baseUrl}}/weather
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "location": "Berlin"
+  }
+}
+
+vars:pre-request {
+  baseUrl: http://localhost:4004/odata/v4/hello
+}

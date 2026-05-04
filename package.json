@@ -1,0 +1,22 @@
+{
+  "name": "cap-hello-world",
+  "version": "1.0.0",
+  "description": "A simple CAP Node.js app with a hello world endpoint",
+  "repository": "",
+  "license": "ISC",
+  "private": true,
+  "dependencies": {
+    "@sap/cds": "^8",
+    "express": "^4"
+  },
+  "devDependencies": {
+    "@sap/cds-dk": "^8",
+    "jest": "^29",
+    "axios": "^1"
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "watch": "cds watch",
+    "test": "jest --forceExit"
+  }
+}
