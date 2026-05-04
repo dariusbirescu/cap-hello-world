@@ -54,4 +54,17 @@ describe('HelloService', () => {
             }
         }, 10000);
     });
+
+    describe('quote()', () => {
+        it('should return a non-empty string', async () => {
+            const { data } = await GET('/odata/v4/hello/quote()');
+            expect(typeof data.value).toBe('string');
+            expect(data.value.length).toBeGreaterThan(0);
+        });
+
+        it('should contain a quote with attribution', async () => {
+            const { data } = await GET('/odata/v4/hello/quote()');
+            expect(data.value).toContain('—');
+        });
+    });
 });
